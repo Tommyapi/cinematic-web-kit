@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>cinematic-web-kit demo</title>
+<meta name="description" content="Seven zero-dependency interaction modules: scroll-scrub, zoom-pullback, arc-carousel, glass-tilt, fan-deck, cursor-swarm, counter.">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">cinematic-web-kit</a>
+  <nav aria-label="Sections">
+    <a href="#scrub">scroll-scrub</a><a href="#zoom">zoom-pullback</a><a href="#arc">arc-carousel</a>
+    <a href="#tilt">glass-tilt</a><a href="#fan">fan-deck</a><a href="#swarm">cursor-swarm</a><a href="#counter">counter</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- 1. scroll-scrub: procedural frames drawn on a canvas, no image or video assets -->
+  <section id="scrub" class="scrub" aria-label="scroll-scrub demo">
+    <div data-ss-stage class="stage">
+      <canvas data-ss-media aria-hidden="true"></canvas>
+      <div class="layer" data-in="0" data-out="0.34"><h1>A quieter <em>world.</em></h1><p>Scroll. The picture moves when you do, stops when you stop, and runs backwards on the way up.</p></div>
+      <div class="layer" data-in="0.38" data-out="0.68"><h2>Every frame is a function of scroll.</h2><p>This tunnel is drawn on a canvas from the scroll position: no video, no images.</p></div>
+      <div class="layer" data-in="0.72" data-out="1"><h2>Real text, real HTML.</h2><p>Headlines stay selectable and indexable. Only the picture is scrubbed.</p></div>
+    </div>
+  </section>
+
+  <!-- 2. zoom-pullback -->
+  <section id="zoom" class="zoom" aria-label="zoom-pullback demo">
+    <div data-zp-stage class="zp-stage">
+      <div class="zp-grid" data-zp-reveal aria-hidden="true"></div>
+      <div class="zp-hero" data-zp-target><h2>Pull back.</h2><p>Keep scrolling and the hero shrinks into the page.</p></div>
+      <p class="zp-caption" data-zp-reveal>The whole page was always there.</p>
+    </div>
+  </section>
+
+  <!-- 3. arc-carousel -->
+  <section id="arc" class="block" aria-labelledby="arc-h">
+    <h2 id="arc-h">arc-carousel</h2>
+    <p class="lede">Drag, flick, press the arrow keys, or click a side card.</p>
+    <div id="arc-root" class="arc"></div>
+    <div class="row"><button id="arc-prev" type="button">Previous</button><button id="arc-next" type="button">Next</button><span id="arc-status" role="status">Card 5 of 9</span></div>
+  </section>
+
+  <!-- 4. glass-tilt -->
+  <section id="tilt" class="block tilt-bg" aria-labelledby="tilt-h">
+    <h2 id="tilt-h">glass-tilt</h2>
+    <p class="lede">Hover, touch and drag, or focus the panel and use the arrow keys.</p>
+    <div class="tilt-stage">
+      <div id="tilt-panel" class="glass" aria-label="Tilting glass panel">
+        <h3>Frosted glass</h3>
+        <p>Max 7 degrees, specular highlight follows the pointer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. fan-deck -->
+  <section id="fan" class="block" aria-labelledby="fan-h">
+    <h2 id="fan-h">fan-deck</h2>
+    <p class="lede">Hover to fan out. Tap on touch screens. Keyboard: focus, Enter, then left and right arrows.</p>
+    <div id="fan-root" class="fan"></div>
+  </section>
+
+  <!-- 6. cursor-swarm -->
+  <section id="swarm" class="block" aria-labelledby="swarm-h">
+    <h2 id="swarm-h">cursor-swarm</h2>
+    <p class="lede">Themed sprites scatter around the cursor and spring home. Here the sprite is a leaf drawn on a canvas.</p>
+    <div id="swarm-root" class="swarm"></div>
+  </section>
+
+  <!-- 7. counter -->
+  <section id="counter" class="block" aria-labelledby="counter-h">
+    <h2 id="counter-h">counter</h2>
+    <p class="lede">The final value is in the markup, so nothing breaks without JavaScript.</p>
+    <dl class="stats">
+      <div><dt>Modules</dt><dd data-cwk-counter="7">7</dd></div>
+      <div><dt>Dependencies</dt><dd data-cwk-counter="0">0</dd></div>
+      <div><dt>Gzipped, all modules, unminified (KB)</dt><dd data-cwk-counter="13.2" data-cwk-decimals="1">13.2</dd></div>
+      <div><dt>Frames drawn per second target</dt><dd data-cwk-counter="60" data-cwk-suffix="+">60+</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="foot"><p>cinematic-web-kit, MIT. All artwork in this demo is drawn in SVG or canvas by the demo script.</p></footer>
+
+<script src="../src/counter.js"></script>
+<script src="../src/zoom-pullback.js"></script>
+<script src="../src/arc-carousel.js"></script>
+<script src="../src/glass-tilt.js"></script>
+<script src="../src/fan-deck.js"></script>
+<script src="../src/cursor-swarm.js"></script>
+<script src="../src/scroll-scrub.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

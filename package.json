@@ -1,0 +1,19 @@
+{
+  "name": "cinematic-web-kit",
+  "version": "0.1.0",
+  "description": "Agent skill and zero-dependency vanilla JS modules for cinematic, scroll-driven websites.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "files": ["src", "skill", "tools", "demo"],
+  "scripts": {
+    "test": "node --test tests/",
+    "test:unit": "node --test tests/unit.pure.test.js tests/unit.dom.test.js",
+    "test:smoke": "node --test tests/smoke.test.js",
+    "test:capture": "node --test tests/capture.test.js",
+    "serve": "node tests/server.js"
+  },
+  "keywords": ["scroll-scrub", "scrollytelling", "cinematic", "agent-skill", "claude-code", "vanilla-js", "parallax", "animation"],
+  "repository": { "type": "git", "url": "git+https://github.com/Tommyapi/cinematic-web-kit.git" },
+  "devDependencies": { "playwright": "^1.65.0" }
+}
